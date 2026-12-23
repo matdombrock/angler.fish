@@ -14,7 +14,8 @@ function param
     # Check if the value is already set
     # If not, ask for it
     if test -z "$curval"
-        read -P "$(echo -e $pmpt)" curval
+        # read -P "$(echo -e $pmpt)" curval
+        set curval (input.line "$(echo -e $pmpt)")
     end
     # Check again, if still not set, check for default
     # Or try again
@@ -23,7 +24,8 @@ function param
             echo "$defval"
             return 0
         end
-        param $argv
+        # param $argv
+        return 1
     end
     echo $curval
 end

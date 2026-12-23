@@ -27,6 +27,7 @@ A tool for building a library of friendly front-ends for stuff you want your com
 ### Planned
 
 - Ensure env vars are set
+- Optional params (undefined)
 - Command aliases
     - Shortcut names for registered commands
 - Black/white list commands from build
@@ -49,8 +50,7 @@ Alpha - Things will break, don't build on this yet!
 ### Install
 
 ```fish
-fish angler.fish
-fish install.fish
+fish angler.fish install
 ```
 
 ### List commands
@@ -62,7 +62,7 @@ fish install.fish
 ### Uninstall
 
 ```fish
-fish uninstall.fish
+fish angler.fish uninstall
 ```
 
 ---
